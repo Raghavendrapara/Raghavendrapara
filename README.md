@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/raghavendra-singh-chauhan-474a7b155"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:raghavendra0360@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/raghavendra-singh-chauhan-474a7b155"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"/></a>
+  <a href="mailto:raghavendra0360@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge"/></a>
   <a href="https://raghavendrapara.github.io/rc-says"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </p>
 
@@ -28,27 +28,27 @@
 
 <table>
 <tr>
-<td width="50%">
-<h3 align="center">🧠 Knowledge Hub</h3>
-<p align="center"><a href="https://github.com/raghavendrapara/social-distro"><img src="https://github-readme-stats.vercel.app/api/pin/?username=raghavendrapara&repo=social-distro&theme=tokyonight&hide_border=true"/></a></p>
-<p align="center">Java 25 Virtual Threads · Kafka fan-out embeddings · pgvector HNSW + Redis RAG</p>
+<td width="50%" align="center">
+<h3>🧠 Knowledge Hub</h3>
+<p>Java 25 Virtual Threads · Kafka fan-out embeddings · pgvector HNSW + Redis RAG</p>
+<a href="https://github.com/raghavendrapara/social-distro"><img src="https://img.shields.io/badge/View_Repo-6366f1?style=for-the-badge"/></a>
 </td>
-<td width="50%">
-<h3 align="center">🎯 B2B Lead Intelligence</h3>
-<p align="center"><a href="REPO_LINK"><img src="https://github-readme-stats.vercel.app/api/pin/?username=raghavendrapara&repo=REPO_NAME&theme=tokyonight&hide_border=true"/></a></p>
-<p align="center">Deterministic scoring + LLM enrichment · FastAPI · PostgreSQL</p>
+<td width="50%" align="center">
+<h3>🎯 B2B Lead Intelligence</h3>
+<p>Deterministic scoring + LLM enrichment · FastAPI · PostgreSQL</p>
+<a href="REPO_LINK"><img src="https://img.shields.io/badge/View_Repo-6366f1?style=for-the-badge"/></a>
 </td>
 </tr>
 <tr>
-<td width="50%">
-<h3 align="center">🧬 Diffu-Syn</h3>
-<p align="center"><a href="REPO_LINK"><img src="https://github-readme-stats.vercel.app/api/pin/?username=raghavendrapara&repo=REPO_NAME&theme=tokyonight&hide_border=true"/></a></p>
-<p align="center">DDPM diffusion for tabular data · Polars streaming beyond RAM</p>
+<td width="50%" align="center">
+<h3>🧬 Diffu-Syn</h3>
+<p>DDPM diffusion for tabular data · Polars streaming beyond RAM</p>
+<a href="REPO_LINK"><img src="https://img.shields.io/badge/View_Repo-6366f1?style=for-the-badge"/></a>
 </td>
-<td width="50%">
-<h3 align="center">📈 OpenBB (37k★)</h3>
-<p align="center"><a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://img.shields.io/badge/OSS_Contributor-Merged_PRs-22d3ee?style=for-the-badge&logo=github&logoColor=white"/></a></p>
-<p align="center">Data-integrity fixes merged into a 37k-star finance terminal</p>
+<td width="50%" align="center">
+<h3>📈 OpenBB (37k★)</h3>
+<p>Data-integrity fixes merged into a 37k-star finance terminal</p>
+<a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://img.shields.io/badge/View_PRs-22d3ee?style=for-the-badge"/></a>
 </td>
 </tr>
 </table>
